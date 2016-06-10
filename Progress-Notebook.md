@@ -3,4 +3,4 @@
 
 Questions:
 
-17.64 -- marks around the final word, possibly a pointer to a scholion?
+17.64 -- marks around the final word in the line -- link word to interior scholion below it

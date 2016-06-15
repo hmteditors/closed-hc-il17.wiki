@@ -2,7 +2,7 @@ Language Usage (langusage): Quoted word or phrase that does not appear in the ma
 
 
 
-Quote 1 (q1): A direct quote of Iliadic text.
+Quote 1 (q1): A direct quote from the line to which the scholion refers.
 
 
 

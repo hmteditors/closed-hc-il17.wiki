@@ -2,3 +2,7 @@
   - the λ is different from the other ones that the scribe typically uses
 
 - Brian Clark.
+
+- Main scholion #66 on 17.163 (226v): Scholion reads Πάτροκλον, while Erbse and Dindorf have Σαρπηδόνα. Verrrrrrrry interesting.
+
+- Brian "Michael" Kelley

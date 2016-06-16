@@ -3,6 +3,6 @@
 
 - Brian Clark.
 
-- Main scholion #66 on 17.163 (226v): Scholion reads Πάτροκλον, while Erbse and Dindorf have Σαρπηδόνα. Verrrrrrrry interesting.
+- Main scholion #66 on 17.163 (226v): Scholion reads Πάτροκλον, while Erbse and Dindorf have Σαρπηδόνα. Verrrrrrrry interesting. Diple refers to both main scholion and intermarginal scholion.
 
 - Brian "Michael" Kelley

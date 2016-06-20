@@ -13,6 +13,11 @@
 
 -Interior scholion on line 218: ἀνηρὴ : Can we tell this is short for ἀνηρημένον, as Dindorf and Erbse suggest? 
 
+-Main scholion referring to line 218 (227v) mentions the Διακόσμος, or "Catalogue of ships." Should we mark this as a title?
+
+-Super confusing main scholion about the Chromioi:urn:cite:hmt:vaimg.VA227VN-0729@0.223,0.6506,0.239,0.0811; The first "Chromis" is clearly the leader of the Mysians referred to in the Catalogue of Ships. It is unclear, however, which Chromios, of the 6 Chromioi in the Iliad, the scholiast is referring to. Also, according to Cunliffe, the Chromios referred to in this line appears three times in Book XVII, and is different from the other Chromioi in the Iliad. His name only appears in lists of names, and the main text does not tell us anything about him except that he is θεοιδης. The last three occurrences of the name Chromios have been left unmarked until we know for sure which Chromios the scholiast is referring to.
+
+
 -Mark (critical mark?) to the left of line 219 on folio 227v: http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA227VN-0729@0.465,0.5627,0.014,0.0143
 
 Prof. Smith suggests, drawing from his experience with this mark in other manuscripts, that it could mean that the line, or some scholion referring to it, is "problematic" in some way. There are no scholia commenting on line 219.

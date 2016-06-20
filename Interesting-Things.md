@@ -16,3 +16,5 @@
 -Mark (critical mark?) to the left of line 219 on folio 227v: http://www.homermultitext.org/hmt-digital/ict.html?urn=urn:cite:hmt:vaimg.VA227VN-0729@0.465,0.5627,0.014,0.0143
 
 Prof. Smith suggests, drawing from his experience with this mark in other manuscripts, that it could mean that the line, or some scholion referring to it, is "problematic" in some way. There are no scholia commenting on line 219.
+
+-Similar mark to above at the end of the lemma on main scholion 80 on 227v. Too large/curved to be a high stop

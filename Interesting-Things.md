@@ -5,8 +5,6 @@
 
 - Main scholion #66 on 17.163 (226v): Scholion reads Πάτροκλον, while Erbse and Dindorf have Σαρπηδόνα. Verrrrrrrry interesting. Diple refers to both main scholion and intermarginal scholion.
 
-- Brian "Michael" Kelley
-
 -Intahmahginal scholion on line 152: straight line to the left of ὁ. What on earth could it be?
 
 - Main Scholia 76 on 227r (Scholion URN: urn:cite:hmt:vaimg.VA227RN-0398@0.17,0.7273,0.646,0.0233): The main text of line 197, on which this scholion comments, is marked with a diple.  The scholion commenting on the line is marked with a small diple, suggesting that the two correspond. Proper mark-up procedure?
@@ -27,3 +25,5 @@ Prof. Smith suggests, drawing from his experience with this mark in other manusc
 -236v, final scholion, commenting on 17.674-5:  "Αριστοτε” abbreviated with some kind of outsized, circumflex like mark over the ε. Preliminary conclusion is that the mark is an expansion of the abbreviation bar.  Suggestions: Search occurrences of other abbreviated persNames  in order to ascertain if this is a common practice; for shortening personal names.  Alternatively, could this be a distinctive practice for Aristotle?
 
 -Something to investigate: Presence of a critical mark and a corresponding scholion with no ὅτι.
+
+-Main Scholion 16, 224r.  Scholion URN: urn:cite:hmt:vaimg.VA224RN-0395@0.6013,0.2542,0.207,0.082 - some difficulty identifying quotations.  Scholion is difficult to read.

@@ -23,3 +23,5 @@
 Prof. Smith suggests, drawing from his experience with this mark in other manuscripts, that it could mean that the line, or some scholion referring to it, is "problematic" in some way. There are no scholia commenting on line 219.
 
 -Similar mark to above at the end of the lemma on main scholion 80 on 227v. Too large/curved to be a high stop
+
+-236v, final scholion, commenting on 17.674-5:  "Αριστοτε” abbreviated with some kind of outsized, circumflex like mark over the ε. Preliminary conclusion is that the mark is an expansion of the abbreviation bar.  Suggestions: Search occurrences of other abbreviated persNames, beginning with Aristotle, in order to ascertain if this is a common practice; for shortening personal names.  Alternatively, could this be a distinctive practice?

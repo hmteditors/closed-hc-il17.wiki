@@ -10,7 +10,7 @@ Quote 2 (q2): A quotation from a no longer extant source; a fragment.The source 
 
 
 
-Quote 3 (q3): A quote presented as contrafactual to some word or phrase in the main text or the multiform tradition, but is not itself an attested multiform. Occasionally explicates the sense of a particular word or phrase, but does not comment exclusively on language usage. (eg. the text does not say…; instead of saying…; we say…)
+Quote 3 (q3): A quote presented as contrafactual to some word or phrase in the main text or the multiform tradition, but is not itself an attested multiform. Occasionally explicates the sense of a particular word or phrase, but does not comment exclusively on language usage. (eg. the text does not say…; instead of saying… we say…)
 
 
 

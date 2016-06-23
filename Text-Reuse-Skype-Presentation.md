@@ -5,6 +5,13 @@ Examples of different types of text reuse from books 17 and 18
 
 Quote 1 (direct quote from the line to which the scholion refers)
 
+Iliad line:
+
+18.82: ἶσον ἐμῇ κεφαλῇ; τὸν ἀπώλεσα, τεύχεα δ᾽ Ἕκτωρ
+
+στικτέον ἐπι τὸ "κεφαλῇ" μᾶλλον γὰρ ἐμφαίνει
+
+discusses the word "κεφαλῇ," which is in the line.
 
 Quote 2 (quotation from a no longer extant text):
 

@@ -19,7 +19,7 @@ An alleged quote of Plato appears in 225r in a scholion commenting on lines 98-9
 
 **Quote 3** (hypothetical speech):
 
-Iliad line:
+Iliad line: 
 18.250: Πανθοίδης. ὃ γὰρ οἶος ὅρα πρόσσω καὶ ὀπίσσω·
 
 scholion:

@@ -28,7 +28,6 @@ scholion:
 **Multiform:**
 
 Iliad line: 
-
 17.51: αἵματί οἱ δεύοντο κόμαι Χαρίτεσσιν ὁμοῖαι
 
 scholion:  

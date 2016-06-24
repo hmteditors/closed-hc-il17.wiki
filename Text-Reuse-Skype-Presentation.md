@@ -9,6 +9,7 @@ Iliad line:
 
 18.82: ἶσον ἐμῇ κεφαλῇ; τὸν ἀπώλεσα, τεύχεα δ᾽ Ἕκτωρ
 
+scholion:
 στικτέον ἐπι τὸ "κεφαλῇ" μᾶλλον γὰρ ἐμφαίνει
 
 discusses the word "κεφαλῇ," which is in the line.

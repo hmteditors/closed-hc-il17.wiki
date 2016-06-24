@@ -21,12 +21,12 @@ An alleged quote of Plato appears in 225r in a scholion commenting on lines 98-9
 **Quote 3** (hypothetical speech):
 
 Iliad line: 
-18.250: Πανθοίδης. ὃ γὰρ οἶος ὅρα πρόσσω καὶ ὀπίσσω·
+17.4: ἀμφὶ δ᾽ ἄρ᾽ αὐτῷ βαῖν᾽ ὥς τις περὶ πόρτακι μήτηρ
 
 scholion:
-τέλειον ἐγκώμιον τοῦ φρονίμου τὰ δὲ ἐναντια ἐπι τοῦ ἄφρονος "οὐδέ τι οἶδε νοῆσαι ἅμα πρόσσω καὶ οπίσσω"
+οὐ γὰρ ἔφη "ὅστις περὶ πόρτακι βοῦς·" ἕστηκεν, ἀλλὰ "μήτηρ"
 
-Provides a hypothetical alternative that would be said if Polydamas were not wise.
+Provides an example of something that is not said.
 
 **Multiform:**
 

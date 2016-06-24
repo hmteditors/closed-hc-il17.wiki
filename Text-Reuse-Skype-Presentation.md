@@ -28,6 +28,16 @@ scholion:
 
 Provides an example of something that is not said.
 
+**Langusage**
+
+Iliad line:
+17.2: Πάτροκλος Τρώεσσι δαμεὶς ἐν δηϊοτῆτι
+
+scholion:
+ἀμφίβολον πότερον "Τρώεσσι" συνήθως κατ' ἐναλλαγὴν πτώσεως παρείληπται. ἀντι τοῦ "Τρώων"... οὕτως "Τρώεσσι δαμασθεὶς" ἀντι τοῦ "ὑπὸ Τρώων".
+
+This scholion comments on the use of the Dative of agent, in place of the genitive of agent.  "ὑπὸ Τρώων” is a langusage, as is "Τρώων."
+
 **Multiform:**
 
 Iliad line: 
@@ -42,12 +52,3 @@ Iliad line:
 scholion:     
  ἐν άλλῳ "Πηλείδᾱο"
 
-**Langusage**
-
-Iliad line:
-17.2: Πάτροκλος Τρώεσσι δαμεὶς ἐν δηϊοτῆτι
-
-scholion:
-ἀμφίβολον πότερον "Τρώεσσι" συνήθως κατ' ἐναλλαγὴν πτώσεως παρείληπται. ἀντι τοῦ "Τρώων"... οὕτως "Τρώεσσι δαμασθεὶς" ἀντι τοῦ "ὑπὸ Τρώων".
-
-This scholion comments on the use of the Dative of agent, in place of the genitive of agent.  "ὑπὸ Τρώων” is a langusage, as is "Τρώων."

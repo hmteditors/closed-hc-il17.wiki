@@ -26,6 +26,8 @@ Iliad line:
 scholion:
 τέλειον ἐγκώμιον τοῦ φρονίμου τὰ δὲ ἐναντια ἐπι τοῦ ἄφρονος "οὐδέ τι οἶδε νοῆσαι ἅμα πρόσσω καὶ οπίσσω"
 
+Provides a hypothetical alternative that would be said if Polydamas were not wise.
+
 **Multiform:**
 
 Iliad line: 

@@ -7,10 +7,10 @@ Examples of different types of text reuse from books 17 and 18
 
 Iliad line:
 
-18.82: ἶσον ἐμῇ κεφαλῇ; τὸν ἀπώλεσα, τεύχεα δ᾽ Ἕκτωρ
+18.82: ἶσον ἐμῇ **κεφαλῇ**; τὸν ἀπώλεσα, τεύχεα δ᾽ Ἕκτωρ
 
 scholion:
-στικτέον ἐπι τὸ "κεφαλῇ" μᾶλλον γὰρ ἐμφαίνει
+στικτέον ἐπι τὸ "**κεφαλῇ**" μᾶλλον γὰρ ἐμφαίνει
 
 discusses the word "κεφαλῇ," which is in the line.
 

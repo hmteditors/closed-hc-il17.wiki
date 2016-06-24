@@ -42,7 +42,7 @@ Iliad line:
 scholion:     
  ἐν άλλῳ "Πηλείδᾱο"
 
-**Languasage**
+**Langusage**
 
 Iliad line:
 17.2: Πάτροκλος Τρώεσσι δαμεὶς ἐν δηϊοτῆτι

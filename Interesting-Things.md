@@ -41,3 +41,5 @@ Prof. Smith suggests, drawing from his experience with this mark in other manusc
 - Folio 236r, scholion 129: The scholion comments on the phrase "οὕ πη" in line 643, suggesting that the phrase does not belong in the line.  In making this point, it reproduces the line, with the addition of the phrase "ἔν τινι τόπῳ" in the place of "οὕ πη," and the addition of the relative pronoun τινα following the infinitive.  Should this entire quote be considered an instance of text reuse?  If so, what kind?  It does not seem to fit the possible new category for Text Reuse, because the added words are not meant to complete the sense of the line or to supply the poem's deficiency. Should the new category be expanded?  Or should this instance be considered a paraphrase?  Or should it be broken up into smaller quotes (two quote1 analyses, and one langusage)?
 
 -Replacement Page 319r: 6 edents on the page; Also, a καὶ on the last line that makes it un-scannable.
+
+-Line 670: There appear many acute-shaped lines from τόσσον to χρόνον, closely grouped and parallel as if from a claw.

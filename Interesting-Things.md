@@ -43,3 +43,5 @@ Prof. Smith suggests, drawing from his experience with this mark in other manusc
 -Replacement Page 319r: 6 edents on the page; Also, a καὶ on the last line that makes it un-scannable.
 
 -Line 670: There appear many acute-shaped lines from τόσσον to χρόνον, closely grouped and parallel as if from a claw.
+
+-In Book 8 of the Venetus B, there is a dash-like critical sign next to line 181, which is edented in the Upsilon but not in the B.

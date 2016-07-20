@@ -1,6 +1,6 @@
 I. Critical Signs and Scholia  
  1. Extract every scholion in books 17-19 in which "ὅτι" or "το σημεῖον" appear within the first three words.  
- 2. For the same corpus, extract every line marked with a critical sign.  
+ 2. √ For the same corpus, extract every line marked with a critical sign.  
  3. Analyze where these two sets co-occur  
 
 II. Edents in Two Manuscripts  

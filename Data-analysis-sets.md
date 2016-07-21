@@ -5,7 +5,7 @@ I. Critical Signs and Scholia
 
 II. Edents in Two Manuscripts  
  1. √ Extract each edented line in both the Venetus B and the Upsilon 1.1 for books 1-8.  
- 2. Analyze co-occurrences as well as disparities in this data set.  
+ 2. √ Analyze co-occurrences as well as disparities in this data set.  
  3. For book 8, determine which edented lines have scholia commenting on them.  
  4. For books 1-8, extract the first three words of every edented line.
 

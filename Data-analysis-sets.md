@@ -1,7 +1,7 @@
-I. Critical Signs and Scholia  
+I. Critical Signs and Scholia (**Complete**)
  1. √Extract every scholion in books 17-19 in which "ὅτι" or "το σημεῖον" appear within the first three words.   (Note: we did NOT exclude lemma from scholia!  We should account for this.)
  2. √ For the same corpus, extract every line marked with a critical sign.  
- 3. Analyze where these two sets co-occur.  (Not quite. We want to compare ***Iliad* lines with ὅτι scholia**, not **ὅτι scholia**, to *Iliad* lines with critical signs.)
+ 3. √ Analyze where these two sets co-occur.  (Not quite. We want to compare ***Iliad* lines with ὅτι scholia**, not **ὅτι scholia**, to *Iliad* lines with critical signs.)
 
 II. Edents in Two Manuscripts  
  1. √ Extract each edented line in both the Venetus B and the Upsilon 1.1 for books 1-8.  

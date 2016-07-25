@@ -45,3 +45,6 @@ Prof. Smith suggests, drawing from his experience with this mark in other manusc
 -Line 670: There appear many acute-shaped lines from τόσσον to χρόνον, closely grouped and parallel as if from a claw.
 
 -In Book 8 of the Venetus B, there is an obelos (dash-like critical sign) next to line 173, which is edented in the Upsilon but not in the B. In the Venetus A, there is an erased smudge next to the line, with a paragraphos over the first word. We are tentatively treating this as an edent in the B.
+
+-On a scholion in 316r, there is a gap with an alpha right before it, and the scholion cut off in the middle of a verb. Could this be the scholiast struggling to read the manuscript he was transcribing?
+ 

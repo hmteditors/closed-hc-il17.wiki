@@ -11,4 +11,6 @@ II. Edents in Two Manuscripts
 
 III. Complete the extraction of Alexandrian Editors and multiforms for books 17-19
 
+Specifically, what data do we want to collect and compare?
+
  
